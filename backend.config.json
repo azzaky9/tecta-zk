@@ -1,0 +1,9 @@
+{
+  "backend": "ultrahonk",
+  "groth16": null,
+  "ultrahonk": {
+    "oracle_hash": "keccak",
+    "recursive": false
+  },
+  "risc0": null
+}

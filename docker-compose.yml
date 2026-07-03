@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  stellar-node:
+    container_name: stellar-local
+    image: stellar/quickstart:testing
+    command: ["--local", "--enable-soroban-rpc"]
+    ports:
+      - "8000:8000"     # Main HTTP port (Horizon API, RPC, Friendbot)
+    # Optional: Mount a local volume for persistent blockchain data
+    # volumes:
+    #   - ./stellar-data:/opt/stellar

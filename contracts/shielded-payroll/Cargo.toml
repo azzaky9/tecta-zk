@@ -1,0 +1,14 @@
+[package]
+name = "shielded-payroll"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+soroban-poseidon = { git = "https://github.com/stellar/rs-soroban-poseidon" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }

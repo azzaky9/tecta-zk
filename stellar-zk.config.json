@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "project_name": "tecta-verifier",
+  "backend": "ultrahonk",
+  "profile": "development",
+  "circuit": {
+    "entry_point": "circuits/src/main.nr",
+    "input_file": "inputs/input.json"
+  },
+  "contract": {
+    "name": "ultrahonk_verifier",
+    "source_dir": "contracts/verifier",
+    "wasm_output": "target/wasm32v1-none/release/ultrahonk_verifier.wasm"
+  },
+  "deploy": {
+    "network": "testnet",
+    "source_identity": "default"
+  }
+}

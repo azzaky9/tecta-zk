@@ -1,0 +1,24 @@
+# Rust's output directory
+target
+tools/
+circuits/out
+
+# Local settings
+.soroban
+.stellar
+
+# JS tooling artifacts (root-level, not the actual frontend — that's in ../tecta)
+node_modules/
+
+# Generated proving output (regenerable via bb prove)
+proofs/
+
+# Debug artifact, not a real project file
+token.json
+
+# Editor-local settings
+.vscode/
+
+# OS/log clutter
+.DS_Store
+*.log
