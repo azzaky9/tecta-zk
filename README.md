@@ -2,6 +2,9 @@
 
 This project implements a Zero-Knowledge (ZK) shielded payroll disbursement system on Stellar/Soroban. HR can deposit a batch of salary commitments, and employees can privately claim their salary to a fresh, anonymous wallet using Noir/UltraHonk proofs.
 
+> **Step-by-step usage guide** (identities, funding, deploy, invoke every function) → [`USAGE.md`](./USAGE.md)
+> **Project architecture, Poseidon hashing, gasless claims explained** → [`PROJECT-DETAILS.md`](./PROJECT-DETAILS.md)
+
 ---
 
 ## Project Structure
